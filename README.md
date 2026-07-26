@@ -1,0 +1,1 @@
+# ttrpg-club-scheduler
